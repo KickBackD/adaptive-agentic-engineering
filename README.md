@@ -2,6 +2,10 @@
 
 **Cross-harness interoperability is a foundational architectural principle.** A person should be able to switch coding tools at a meaningful checkpoint and continue the work without reconstructing a conversation.
 
+## AAE Kit
+
+The [AAE Kit](kit/README.md) plans, installs, checks and rolls back the two pilot skills in a compatible checkout. The [implementation plan](workstreams/kit/plan.md) covers independent review and preview comparison. [ADR 0003](0003-kit-and-hub.md) explains why the Hub experiment follows the Kit.
+
 ## The engineering loop
 
 The [reference model](engineering-loop.md) follows one outcome from a fresh start through verification and handback. Each role gets the context needed for its next decision. Jurisdiction determines who may act. Assurance determines when someone else can rely on the result.
